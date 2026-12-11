@@ -4,8 +4,8 @@
 
 | Browser | Status |
 | --- | --- |
-| <img src="https://raw.githubusercontent.com/NaturalCarr/connectwise-timesheet-helper/codex/reconstructed-history/docs/assets/browsers/chrome.svg" width="20" height="20" alt=""> **Chrome** | ✅ Verified |
-| <img src="https://raw.githubusercontent.com/NaturalCarr/connectwise-timesheet-helper/codex/reconstructed-history/docs/assets/browsers/brave.svg" width="20" height="20" alt=""> **Brave** | ✅ Verified |
+| [<img src="https://raw.githubusercontent.com/NaturalCarr/connectwise-timesheet-helper/codex/reconstructed-history/docs/assets/browsers/chrome.svg" width="20" height="20" alt=""> **Chrome**](https://www.google.com/chrome/) | ✅ Verified |
+| [<img src="https://raw.githubusercontent.com/NaturalCarr/connectwise-timesheet-helper/codex/reconstructed-history/docs/assets/browsers/brave.svg" width="20" height="20" alt=""> **Brave**](https://brave.com/download/) | ✅ Verified |
 
 ## Install
 
