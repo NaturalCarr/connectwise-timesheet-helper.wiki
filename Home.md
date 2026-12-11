@@ -6,8 +6,8 @@ Guides and answers for tickets, timesheets, Daily Reports, IIQ Rake, and recover
 
 | Browser | Status |
 | --- | --- |
-| <img src="https://raw.githubusercontent.com/NaturalCarr/connectwise-timesheet-helper/codex/reconstructed-history/docs/assets/browsers/chrome.svg" width="20" height="20" alt=""> **Chrome** | Expected compatible; not yet tested |
-| <img src="https://raw.githubusercontent.com/NaturalCarr/connectwise-timesheet-helper/codex/reconstructed-history/docs/assets/browsers/brave.svg" width="20" height="20" alt=""> **Brave** | Tested |
+| <img src="https://raw.githubusercontent.com/NaturalCarr/connectwise-timesheet-helper/codex/reconstructed-history/docs/assets/browsers/chrome.svg" width="20" height="20" alt=""> **Chrome** | ✅ Verified |
+| <img src="https://raw.githubusercontent.com/NaturalCarr/connectwise-timesheet-helper/codex/reconstructed-history/docs/assets/browsers/brave.svg" width="20" height="20" alt=""> **Brave** | ✅ Verified |
 
 - [Install and get started](https://github.com/NaturalCarr/connectwise-timesheet-helper/wiki/User-guide)
 - [Frequently asked questions](https://github.com/NaturalCarr/connectwise-timesheet-helper/wiki/FAQ)
