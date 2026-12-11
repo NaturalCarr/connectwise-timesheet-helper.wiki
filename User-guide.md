@@ -1,9 +1,16 @@
 # User guide
 
+## Browser compatibility
+
+| Browser | Status |
+| --- | --- |
+| <img src="https://raw.githubusercontent.com/NaturalCarr/connectwise-timesheet-helper/codex/reconstructed-history/docs/assets/browsers/chrome.svg" width="20" height="20" alt=""> **Chrome** | Expected compatible; not yet tested |
+| <img src="https://raw.githubusercontent.com/NaturalCarr/connectwise-timesheet-helper/codex/reconstructed-history/docs/assets/browsers/brave.svg" width="20" height="20" alt=""> **Brave** | Tested |
+
 ## Install
 
 1. Download the ZIP from [Releases](https://github.com/NaturalCarr/connectwise-timesheet-helper/releases/latest) and extract it to a permanent folder.
-2. Open `brave://extensions`, enable Developer mode, and choose **Load unpacked**. Select the folder containing `manifest.json`.
+2. Open `chrome://extensions` (Chrome) or `brave://extensions` (Brave), enable Developer mode, and choose **Load unpacked**. Select the folder containing `manifest.json`.
 3. Open the helper's Settings and enter your Ticket Owner and ConnectWise defaults.
 4. Sign in to ConnectWise and select its tab in the helper.
 

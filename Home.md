@@ -2,6 +2,13 @@
 
 Guides and answers for tickets, timesheets, Daily Reports, IIQ Rake, and recovery.
 
+## Browser compatibility
+
+| Browser | Status |
+| --- | --- |
+| <img src="https://raw.githubusercontent.com/NaturalCarr/connectwise-timesheet-helper/codex/reconstructed-history/docs/assets/browsers/chrome.svg" width="20" height="20" alt=""> **Chrome** | Expected compatible; not yet tested |
+| <img src="https://raw.githubusercontent.com/NaturalCarr/connectwise-timesheet-helper/codex/reconstructed-history/docs/assets/browsers/brave.svg" width="20" height="20" alt=""> **Brave** | Tested |
+
 - [Install and get started](https://github.com/NaturalCarr/connectwise-timesheet-helper/wiki/User-guide)
 - [Frequently asked questions](https://github.com/NaturalCarr/connectwise-timesheet-helper/wiki/FAQ)
 - [Download the extension](https://github.com/NaturalCarr/connectwise-timesheet-helper/releases/latest)
