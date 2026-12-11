@@ -21,4 +21,4 @@
 
 - [Download](https://github.com/NaturalCarr/connectwise-timesheet-helper/releases/latest)
 - [Repository](https://github.com/NaturalCarr/connectwise-timesheet-helper)
-- [JSON reference](https://github.com/NaturalCarr/connectwise-timesheet-helper/blob/codex/reconstructed-history/docs/DAILY_JSON.md)
+- [JSON reference](https://github.com/NaturalCarr/connectwise-timesheet-helper/blob/main/docs/DAILY_JSON.md)

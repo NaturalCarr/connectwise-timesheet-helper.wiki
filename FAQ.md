@@ -1,6 +1,6 @@
 # Frequently asked questions
 
-[Documentation home](https://github.com/NaturalCarr/connectwise-timesheet-helper/wiki) · [User guide](https://github.com/NaturalCarr/connectwise-timesheet-helper/blob/codex/reconstructed-history/docs/USAGE.md) · [Project overview](https://github.com/NaturalCarr/connectwise-timesheet-helper)
+[Documentation home](https://github.com/NaturalCarr/connectwise-timesheet-helper/wiki) · [User guide](https://github.com/NaturalCarr/connectwise-timesheet-helper/blob/main/docs/USAGE.md) · [Project overview](https://github.com/NaturalCarr/connectwise-timesheet-helper)
 
 ## Which browsers work with the helper?
 
@@ -14,7 +14,7 @@ No. The extension uses the visible ConnectWise page in your signed-in browser. T
 
 ## Can I use another AI agent to prepare my timesheet?
 
-Yes. The JSON contract is model independent. Give the agent the [work JSON guide](https://github.com/NaturalCarr/connectwise-timesheet-helper/blob/codex/reconstructed-history/docs/AGENTS.md) and your actual work facts.
+Yes. The JSON contract is model independent. Give the agent the [work JSON guide](https://github.com/NaturalCarr/connectwise-timesheet-helper/blob/main/docs/AGENTS.md) and your actual work facts.
 
 ## Should I import the full JSON again after a run stops?
 

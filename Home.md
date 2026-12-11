@@ -6,8 +6,8 @@ Guides and answers for tickets, timesheets, Daily Reports, IIQ Rake, and recover
 
 | Browser | Status |
 | --- | --- |
-| [<img src="https://raw.githubusercontent.com/NaturalCarr/connectwise-timesheet-helper/codex/reconstructed-history/docs/assets/browsers/chrome.svg" width="20" height="20" alt=""> **Chrome**](https://www.google.com/chrome/) | ✅ Verified |
-| [<img src="https://raw.githubusercontent.com/NaturalCarr/connectwise-timesheet-helper/codex/reconstructed-history/docs/assets/browsers/brave.svg" width="20" height="20" alt=""> **Brave**](https://brave.com/download/) | ✅ Verified |
+| [<img src="https://raw.githubusercontent.com/NaturalCarr/connectwise-timesheet-helper/main/docs/assets/browsers/chrome.svg" width="20" height="20" alt=""> **Chrome**](https://www.google.com/chrome/) | ✅ Verified |
+| [<img src="https://raw.githubusercontent.com/NaturalCarr/connectwise-timesheet-helper/main/docs/assets/browsers/brave.svg" width="20" height="20" alt=""> **Brave**](https://brave.com/download/) | ✅ Verified |
 
 - [Install and get started](https://github.com/NaturalCarr/connectwise-timesheet-helper/wiki/User-guide)
 - [Frequently asked questions](https://github.com/NaturalCarr/connectwise-timesheet-helper/wiki/FAQ)
@@ -31,6 +31,6 @@ Use **Find a page or section** on the right to find a topic, or choose a guide b
 
 ## JSON and development
 
-- [Prepare work JSON](https://github.com/NaturalCarr/connectwise-timesheet-helper/blob/codex/reconstructed-history/docs/AGENTS.md)
-- [Daily JSON reference](https://github.com/NaturalCarr/connectwise-timesheet-helper/blob/codex/reconstructed-history/docs/DAILY_JSON.md)
-- [Agent protocol and CLI commands](https://github.com/NaturalCarr/connectwise-timesheet-helper/blob/codex/reconstructed-history/docs/AGENT_PROTOCOL.md)
+- [Prepare work JSON](https://github.com/NaturalCarr/connectwise-timesheet-helper/blob/main/docs/AGENTS.md)
+- [Daily JSON reference](https://github.com/NaturalCarr/connectwise-timesheet-helper/blob/main/docs/DAILY_JSON.md)
+- [Agent protocol and CLI commands](https://github.com/NaturalCarr/connectwise-timesheet-helper/blob/main/docs/AGENT_PROTOCOL.md)
